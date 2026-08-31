@@ -1,6 +1,77 @@
-/* Estilo do Botão de Curtida */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f051d; /* Roxo escuro */
+    color: #ffffff;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #d90429, #7b2cbf); /* Gradiente vibrante */
+    padding: 30px 20px;
+    box-shadow: 0 4px 15px rgba(217, 4, 41, 0.4);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #1a0933;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 2px solid #ff007f; /* Borda rosa neon */
+    box-shadow: 0 0 15px rgba(255, 0, 127, 0.2);
+}
+
+.card h2 {
+    color: #ff007f;
+    margin-bottom: 15px;
+}
+
+.midia {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Estilo do Botão Tema Festa */
 .btn-curtir {
-    background-color: #ff6b00;
+    background-color: #ff007f;
     color: #ffffff;
     border: none;
     padding: 10px 20px;
@@ -9,11 +80,12 @@
     border-radius: 20px;
     cursor: pointer;
     margin-top: 15px;
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
     transition: transform 0.2s, background-color 0.2s;
 }
 
 .btn-curtir:hover {
-    background-color: #e05d00;
+    background-color: #d9006c;
     transform: scale(1.05);
 }
 
@@ -23,8 +95,16 @@
 
 #contador-curtidas {
     background-color: #ffffff;
-    color: #ff6b00;
+    color: #ff007f;
     padding: 2px 8px;
     border-radius: 12px;
     margin-left: 5px;
+}
+
+footer {
+    background-color: #1a0933;
+    padding: 15px;
+    font-size: 0.9rem;
+    color: #aaa;
+    border-top: 1px solid #7b2cbf;
 }
