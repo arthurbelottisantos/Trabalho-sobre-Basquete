@@ -1,3 +1,4 @@
+ TRABALHO SOBRE MÚSICA/DANÇA
 Esse trabalho é sobre música/dança eu escolhi esse tema para o trabalho pois acho que a dança é uma atividade que une movimento, música e expressão corporal.
 Além de ser divertida ela traz vários benefícios para o corpo e para a mente
 A dança é uma forma de expressão artística e também uma atividade física que utiliza movimentos do corpo
